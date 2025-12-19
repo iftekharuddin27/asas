@@ -43,3 +43,23 @@ I explored two distinct Self-Supervised Learning architectures to learn feature 
 * **Architectures:** ResNet, Vision Transformer (ViT)
 * **Techniques:** Contrastive Learning, Masked Image Modeling, Pseudo-Labeling
 * **Environment:** Kaggle Kernels
+
+
+### Project Structure
+
+```bash
+CSE475-Machine-Learning
+│
+├── README.md
+│
+├── assignment_1             
+│   ├── yolo_v10.ipynb
+│   ├── yolo_v11.ipynb
+│   ├── yolo_v12.ipynb
+│   └── yolo_comparison_xai.ipynb    
+│
+└── assignment_2            
+    ├── ssl_pretraining.ipynb
+    └── ssl_finetuning.ipynb
+
+```
